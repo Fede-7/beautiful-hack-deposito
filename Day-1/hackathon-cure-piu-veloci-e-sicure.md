@@ -37,3 +37,6 @@ CONSULTA QUESTE FONTI PER AVERE DATI AFFIDABILI E UTILI
     Dati aperti o sintetici: nessun dato sanitario reale. Si usano fonti ufficiali come EMA, AIFA, Ministero della Salute, Gazzetta Ufficiale, Agenas e registri pubblici degli studi clinici.
 
 Le soluzioni che non rispettano queste regole non saranno valutate.
+
+# NotebookLM Link
+https://notebook.google.com/notebook/f25f3be8-d150-4e17-8138-c9bd83f97662

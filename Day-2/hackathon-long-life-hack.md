@@ -31,3 +31,5 @@ https://www.epicentro.iss.it/archivio/2024/6-6-2024
     Nessuna scorciatoia: le soluzioni non aiutano ad aggirare le valutazioni di sicurezza ed efficacia, né a ottenere farmaci non autorizzati o senza ricetta. Non vendono, non indicano dove comprare un farmaco e non confrontano prezzi.
     Fonti ufficiali, dati aperti o sintetici: nessun dato sanitario reale. Demo e giochi usano siti simulati e nessun sito reale viene accusato pubblicamente.
 
+# NotebookLM Link
+https://notebook.google.com/notebook/a2fe69df-9366-4459-8650-c0e5609783d1
